@@ -4,7 +4,7 @@
     /** Do updates on pre-commit additional dependencies */
     {
       customType: 'regex',
-      fileMatch: ['^\\.pre\\-commit\\-config\\.yaml$'],
+      managerFilePatterns: ['/^\\.pre\\-commit\\-config\\.yaml$/'],
       matchStrings: [
         // Matches dependency definitions in the format:
         // - package==1.2.3

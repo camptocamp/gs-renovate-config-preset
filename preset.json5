@@ -3,7 +3,7 @@
     /** Update the preset tag */
     {
       customType: 'regex',
-      fileMatch: ['^\\.github/renovate\\.json5$'],
+      managerFilePatterns: ['/^\\.github/renovate\\.json5$/'],
       matchStrings: ['["\']github>(?<depName>[^:]+)(:.*)?#(?<currentValue>[0-9\\.]+)["\']'],
       datasourceTemplate: 'github-tags',
     },
