@@ -10,7 +10,7 @@
   minimumReleaseAge: '7 days',
   minimumReleaseAgeBehaviour: 'timestamp-optional',
   html: {
-    fileMatch: ['\\.html?$', '\\.html?.mako$'],
+    managerFilePatterns: ['/\\.html?$/', '/\\.html?.mako$/'],
   },
   lockFileMaintenance: {
     enabled: true,
